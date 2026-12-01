@@ -1,0 +1,11 @@
+Test,Bandwidth_MiB_s,IOPS,Latency_us
+Sequential Read 4K,380.71,97462.13,9.62
+Sequential Write 4K,392.70,100530.15,9.19
+Sequential Read 64K,2967.29,47476.58,20.35
+Sequential Write 64K,2223.64,35578.28,24.87
+Sequential Read 1M,5680.08,5680.08,174.64
+Sequential Write 1M,4460.78,4460.78,198.63
+Random Read 4K,88.44,22639.51,43.40
+Random Write 4K,395.18,101165.37,9.08
+Random Read 64K,742.01,11872.17,83.28
+Random Write 64K,2204.14,35266.19,24.98
