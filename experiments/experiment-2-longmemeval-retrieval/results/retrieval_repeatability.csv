@@ -1,0 +1,4 @@
+run,elapsed_time_seconds,total_questions,successful_retrievals,hit_at_5
+1,11.829,500,474,94.8
+2,11.764,500,474,94.8
+3,11.801,500,474,94.8
