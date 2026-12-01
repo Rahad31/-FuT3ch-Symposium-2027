@@ -1,0 +1,10 @@
+{
+    "method": "TF-IDF baseline",
+    "dataset": "LongMemEval S Cleaned",
+    "total_questions": 500,
+    "top_k": 5,
+    "successful_retrievals": 474,
+    "failed_retrievals": 26,
+    "hit_at_5": 0.948,
+    "hit_at_5_percentage": 94.8
+}
